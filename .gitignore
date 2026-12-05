@@ -1,0 +1,6 @@
+# Solo el microservicio de autenticacion
+node_modules/
+.env
+.pglite/
+npm-debug.log*
+.vercel
