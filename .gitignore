@@ -1,0 +1,5 @@
+# Solo el microservicio de reportes
+node_modules/
+.env
+npm-debug.log*
+.vercel
