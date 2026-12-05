@@ -7,6 +7,8 @@ y reporte en PDF generado con un paquete de npm (`pdfkit`).
 
 **Fichas 3406204 y 3406211 · SENA · Node.js**
 
+Repositorio: <https://github.com/stronghoold/taller_final>
+
 ---
 
 ## 1. Descripción
@@ -78,7 +80,7 @@ Como cada servicio vive en su propia rama, se trabaja con tres copias (o tres
 ventanas de terminal) usando `git worktree`:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO> trabajo-final
+git clone https://github.com/stronghoold/taller_final.git trabajo-final
 cd trabajo-final
 
 git worktree add ../srv-autenticacion srv-autenticacion
